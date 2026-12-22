@@ -1,4 +1,9 @@
 
+<img width="736" height="389" alt="Captura de pantalla 2026-12-22 a las 14 51 52" src="https://github.com/user-attachments/assets/d0463276-f194-4a9f-a801-c23c4cf3a85d" />
+<img width="1464" height="757" alt="Captura de pantalla 2026-12-22 a las 15 34 21" src="https://github.com/user-attachments/assets/85028c04-19a5-4f79-92e7-c3f1beec50a5" />
+
+
+
 # Prácticas 1, 2, 3, 4 y Batería de 20 Ejercicios — Tema 4 (SQL)
 
 Entrega de los ejercicios correspondientes a las prácticas 1, 2, 3, 4 y la batería de 20 ejercicios del tema 4 de SQL, organizada por carpetas para mantener todo claro.
