@@ -1,4 +1,4 @@
-<img width="475" height="765" alt="Captura de pantalla 2026-12-22 a las 15 37 57" src="https://github.com/user-attachments/assets/fb68e04f-ef7a-4c51-ba45-f0d0e2d5206a" /><img width="736" height="389" alt="Captura de pantalla 2026-12-22 a las 14 51 52" src="https://github.com/user-attachments/assets/d0463276-f194-4a9f-a801-c23c4cf3a85d" /><img width="1464" height="757" alt="Captura de pantalla 2026-12-22 a las 15 34 21" src="https://github.com/user-attachments/assets/85028c04-19a5-4f79-92e7-c3f1beec50a5" />
+<img width="806" height="684" alt="Captura de pantalla 2026-12-22 a las 15 41 55" src="https://github.com/user-attachments/assets/5d8b7c96-ec0d-4d80-87a3-0efaf85f260b" />
 
 # Prácticas 1, 2, 3, 4 y Batería de 20 Ejercicios — Tema 4 (SQL)
 
